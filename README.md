@@ -1,4 +1,4 @@
-# sigma
+# eigenvalue-problem
 
 Home for various EventBus Bridge clients
 
